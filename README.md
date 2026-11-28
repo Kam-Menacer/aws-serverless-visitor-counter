@@ -6,8 +6,10 @@ A serverless visitor counter for my static portfolio site. Every page load calls
 
 ## Architecture
 
+```
 Browser -> CloudFront -> S3 (static site)
 Browser -> API Gateway (HTTP API, GET /count) -> Lambda (Python) -> DynamoDB
+```
 
 ## Services used
 
